@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get a Quote - FinalExpense Insurance</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-heart"></i>
+                <span>FinalExpense</span>
+            </a>
+            
+            <!-- Animated Hamburger Menu -->
+            <button class="navbar-toggler" type="button" id="menuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quotes.html">Get Quotes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="blogs.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faqs.html">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="support.html">Support</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-shield-heart"></i>
+            <span>FinalExpense</span>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-info-circle"></i> About
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="services.html">
+                    <i class="fas fa-hand-holding-heart"></i> Services
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="quotes.html">
+                    <i class="fas fa-star"></i> Get Quotes
+                </a>
+            </li>
+               <li class="nav-item">
+                <a class="nav-link" href="blogs.html">
+                    <i class="fas fa-blog"></i> Blog
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="faqs.html">
+                    <i class="fas fa-question-circle"></i> FAQs
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="support.html">
+                    <i class="fas fa-headset"></i> Support
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="sidebar-contact">
+                <p><i class="fas fa-phone"></i> 1-800-123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@finalguard.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quote Hero Section -->
+    <section class="quote-hero-section">
+        <div class="container">
+            <div class="row min-vh-60 align-items-center">
+                <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="quote-hero-badge mb-4">
+                        <span class="badge-pill">Free & No Obligation</span>
+                    </div>
+                    <h1 class="quote-hero-title">
+                        Get Your <span class="highlight">Free Quote</span>
+                    </h1>
+                    <p class="quote-hero-description mx-auto mb-5">
+                        Fill out the form below to receive your personalized quote. 
+                        It only takes a minute and there's absolutely no obligation.
+                    </p>
+                    <br><br><br>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+  <!-- Quote Form Section -->
+<section class="quote-form-section-simple">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <div class="quote-form-container-simple" data-aos="fade-up">
+                    
+                    <!-- QuoteForm - FIXED: Labels outside inputs -->
+                    <form id="quoteForm" class="quote-form-simple">
+                        
+                        <div class="row g-4">
+                            <!-- First Name & Last Name -->
+                            <div class="col-md-6">
+                                <label for="firstName" class="form-label">First Name <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="firstName" placeholder="Enter your first name" required>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <label for="lastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="lastName" placeholder="Enter your last name" required>
+                            </div>
+                            
+                            <!-- Email Address -->
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+                                <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                            </div>
+                            
+                            <!-- Phone Number -->
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label">Phone Number <span class="text-danger">*</span></label>
+                                <input type="tel" class="form-control" id="phone" placeholder="(555) 123-4567" required>
+                            </div>
+                            
+                            <!-- Address -->
+                            <div class="col-12">
+                                <label for="address" class="form-label">Street Address <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="address" placeholder="123 Main St" required>
+                            </div>
+                            
+                            <!-- City -->
+                            <div class="col-md-4">
+                                <label for="city" class="form-label">City <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="city" placeholder="Enter your city" required>
+                            </div>
+                            
+                            <!-- State - ADD THIS BACK (it was missing) -->
+                            <div class="col-md-4">
+                                <label for="state" class="form-label">State <span class="text-danger">*</span></label>
+                                <select class="form-select" id="state" required>
+                                    <option value="" selected disabled>Select State</option>
+                                    <option value="AL">Alabama</option>
+                                    <option value="AK">Alaska</option>
+                                    <option value="AZ">Arizona</option>
+                                    <option value="AR">Arkansas</option>
+                                    <option value="CA">California</option>
+                                    <option value="CO">Colorado</option>
+                                    <option value="CT">Connecticut</option>
+                                    <option value="DE">Delaware</option>
+                                    <option value="FL">Florida</option>
+                                    <option value="GA">Georgia</option>
+                                    <option value="HI">Hawaii</option>
+                                    <option value="ID">Idaho</option>
+                                    <option value="IL">Illinois</option>
+                                    <option value="IN">Indiana</option>
+                                    <option value="IA">Iowa</option>
+                                    <option value="KS">Kansas</option>
+                                    <option value="KY">Kentucky</option>
+                                    <option value="LA">Louisiana</option>
+                                    <option value="ME">Maine</option>
+                                    <option value="MD">Maryland</option>
+                                    <option value="MA">Massachusetts</option>
+                                    <option value="MI">Michigan</option>
+                                    <option value="MN">Minnesota</option>
+                                    <option value="MS">Mississippi</option>
+                                    <option value="MO">Missouri</option>
+                                    <option value="MT">Montana</option>
+                                    <option value="NE">Nebraska</option>
+                                    <option value="NV">Nevada</option>
+                                    <option value="NH">New Hampshire</option>
+                                    <option value="NJ">New Jersey</option>
+                                    <option value="NM">New Mexico</option>
+                                    <option value="NY">New York</option>
+                                    <option value="NC">North Carolina</option>
+                                    <option value="ND">North Dakota</option>
+                                    <option value="OH">Ohio</option>
+                                    <option value="OK">Oklahoma</option>
+                                    <option value="OR">Oregon</option>
+                                    <option value="PA">Pennsylvania</option>
+                                    <option value="RI">Rhode Island</option>
+                                    <option value="SC">South Carolina</option>
+                                    <option value="SD">South Dakota</option>
+                                    <option value="TN">Tennessee</option>
+                                    <option value="TX">Texas</option>
+                                    <option value="UT">Utah</option>
+                                    <option value="VT">Vermont</option>
+                                    <option value="VA">Virginia</option>
+                                    <option value="WA">Washington</option>
+                                    <option value="WV">West Virginia</option>
+                                    <option value="WI">Wisconsin</option>
+                                    <option value="WY">Wyoming</option>
+                                </select>
+                            </div>
+                            
+                            <!-- ZIP Code -->
+                            <div class="col-md-4">
+                                <label for="zipCode" class="form-label">ZIP Code <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="zipCode" placeholder="12345" required>
+                            </div>
+                            
+                            <!-- Age -->
+                            <div class="col-md-4">
+                                <label for="age" class="form-label">Age <span class="text-danger">*</span></label>
+                                <input type="number" class="form-control" id="age" placeholder="Enter your age" min="18" max="85" required>
+                            </div>
+                            
+                            <!-- Agreement Checkbox -->
+                            <div class="col-12 mt-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a>. I consent to being contacted by a representative about insurance quotes. <span class="text-danger">*</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Submit Button -->
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-submit-simple">
+                                    Get My Free Quote <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <!-- Success Message (Hidden by default) -->
+                    <div class="quote-success-simple" id="quoteSuccess" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Thank You!</h3>
+                        <p>Your quote request has been submitted successfully. A representative will contact you within 24 hours with your personalized quote.</p>
+                        <div class="quote-details">
+                            <p><strong>Reference Number:</strong> <span id="refNumber">FQ-2024-12345</span></p>
+                        </div>
+                        <a href="index.html" class="btn btn-primary">Return to Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Why Get a Quote Section -->
+    <section class="why-quote-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Why Get a Quote</span>
+                <h2 class="section-title">Benefits of Requesting a Quote</h2>
+                <p class="section-description">See why thousands of families trust us</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Fast & Easy</h4>
+                        <p>Get a quote in under 2 minutes with our simple form</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>No Obligation</h4>
+                        <p>You're under no obligation to purchase</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h4>100% Secure</h4>
+                        <p>Your information is protected with bank-level security</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Common Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-description">Answers to common questions about getting a quote</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="quoteFaqAccordion">
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq1">
+                                    How long does it take to get a quote?
+                                </button>
+                            </h2>
+                            <div id="quoteFaq1" class="accordion-collapse collapse show" data-bs-parent="#quoteFaqAccordion">
+                                <div class="accordion-body">
+                                    Our online form takes less than 2 minutes to complete. Once submitted, a licensed representative will contact you within 24 hours with your personalized quote.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq2">
+                                    Is there any cost to get a quote?
+                                </button>
+                            </h2>
+                            <div id="quoteFaq2" class="accordion-collapse collapse" data-bs-parent="#quoteFaqAccordion">
+                                <div class="accordion-body">
+                                    No, our quotes are completely free with no obligation. You only pay if you decide to purchase a policy.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq3">
+                                    Do I need a medical exam?
+                                </button>
+                            </h2>
+                            <div id="quoteFaq3" class="accordion-collapse collapse" data-bs-parent="#quoteFaqAccordion">
+                                <div class="accordion-body">
+                                    No medical exam is required for our final expense plans. Acceptance is guaranteed regardless of your health condition.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#quoteFaq4">
+                                    How is my information protected?
+                                </button>
+                            </h2>
+                            <div id="quoteFaq4" class="accordion-collapse collapse" data-bs-parent="#quoteFaqAccordion">
+                                <div class="accordion-body">
+                                    We use 256-bit encryption and bank-level security to protect your personal information. We never share your data with third parties without your consent.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-wrapper text-center" data-aos="zoom-in">
+                <h2>Ready to Get Started?</h2>
+                <p>Get your free quote today and secure your family's future.</p>
+                <a href="#top" class="btn btn-light btn-lg">Get Your Free Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="currentColor" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <div class="footer-particles">
+            <div class="particle" style="--i:1"></div>
+            <div class="particle" style="--i:2"></div>
+            <div class="particle" style="--i:3"></div>
+            <div class="particle" style="--i:4"></div>
+            <div class="particle" style="--i:5"></div>
+            <div class="particle" style="--i:6"></div>
+            <div class="particle" style="--i:7"></div>
+            <div class="particle" style="--i:8"></div>
+            <div class="particle" style="--i:9"></div>
+            <div class="particle" style="--i:10"></div>
+        </div>
+
+        <div class="container">
+            <!-- Animated Footer Logo/Brand -->
+            <div class="footer-brand" data-aos="fade-up" data-aos-duration="1000">
+                <div class="brand-icon-wrapper">
+                    <i class="fas fa-shield-heart"></i>
+                    <div class="ripple-animation"></div>
+                </div>
+                <h2>FinalGuard</h2>
+                <div class="brand-tagline">Protecting What Matters Most</div>
+            </div>
+
+            <!-- Main Footer Content -->
+            <div class="row g-4">
+                <!-- Company Info with Animated Stats -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-info-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📋</span>
+                            About Us
+                        </h4>
+                        <div class="info-content">
+                            <p class="company-description">
+                                Protecting families and securing futures since 1995. We're committed to providing peace of mind through reliable final expense insurance.
+                            </p>
+                            
+                            <!-- Animated Stats -->
+                            <div class="footer-stats">
+                                <div class="stat-item">
+                                    <div class="stat-icon">👥</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="50000">0</span>
+                                        <span class="stat-label">Clients</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">⭐</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="15">0</span>
+                                        <span class="stat-label">Years</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">🏆</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="25">0</span>
+                                        <span class="stat-label">Awards</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Animated Contact Info -->
+                            <div class="footer-contact-mini">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>1-800-123-4567</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>info@finalguard.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links with Animated Icons -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">🔗</span>
+                            Quick Links
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                             <li><a href="quotes.html"><i class="fas fa-chevron-right"></i> Get Quotes</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Resources with Hover Effects -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📚</span>
+                            Resources
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="blogs.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                            <li><a href="faqs.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+                            <li><a href="privacy.html"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="support.html"><i class="fas fa-chevron-right"></i> Support Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Footer Bottom -->
+            <div class="footer-bottom-enhanced" data-aos="fade-up">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="copyright">
+                            <i class="far fa-copyright"></i>
+                            <span>2024 FinalGuard. All rights reserved.</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-badges">
+                            <a href="privacy.html" class="badge text-decoration-none">
+                                <i class="fas fa-shield-alt"></i>
+                                SSL Secure
+                            </a>
+                            <a  href="privacy.html"class="badge text-decoration-none">
+                                <i class="fas fa-lock"></i>
+                                Privacy Protected
+                            </a>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-made-with">
+                    Designed with <i class="fas fa-heart heart-beat"></i> for your peace of mind
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Quote Page Specific Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Form submission
+            const quoteForm = document.getElementById('quoteForm');
+            const quoteSuccess = document.getElementById('quoteSuccess');
+            
+            if (quoteForm) {
+                quoteForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Validate all required fields
+                    const firstName = document.getElementById('firstName').value;
+                    const lastName = document.getElementById('lastName').value;
+                    const email = document.getElementById('email').value;
+                    const phone = document.getElementById('phone').value;
+                    const address = document.getElementById('address').value;
+                    const city = document.getElementById('city').value;
+                    const state = document.getElementById('state').value;
+                    const zipCode = document.getElementById('zipCode').value;
+                    const age = document.getElementById('age').value;
+                    const agreeTerms = document.getElementById('agreeTerms').checked;
+                    
+                    if (!firstName || !lastName || !email || !phone || !address || !city || !state || !zipCode || !age) {
+                        alert('Please fill in all required fields.');
+                        return;
+                    }
+                    
+                    // Validate email
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(email)) {
+                        alert('Please enter a valid email address.');
+                        return;
+                    }
+                    
+                    // Validate age
+                    if (age < 18 || age > 85) {
+                        alert('Age must be between 18 and 85.');
+                        return;
+                    }
+                    
+                    if (!agreeTerms) {
+                        alert('Please agree to the terms and conditions.');
+                        return;
+                    }
+                    
+                    // Hide form, show success
+                    quoteForm.style.display = 'none';
+                    quoteSuccess.style.display = 'block';
+                    
+                    // Generate random reference number
+                    const refNum = 'FQ-' + new Date().getFullYear() + '-' + Math.floor(10000 + Math.random() * 90000);
+                    document.getElementById('refNumber').textContent = refNum;
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - FinalExpense Insurance</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-heart"></i>
+                <span>FinalExpense</span>
+            </a>
+            
+            <!-- Animated Hamburger Menu -->
+            <button class="navbar-toggler" type="button" id="menuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="quotes.html">Get Quotes</a>
+                    </li>
+                  
+                  
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="blogs.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faqs.html">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="support.html">Support</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-shield-heart"></i>
+            <span>FinalExpense</span>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-info-circle"></i> About
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="services.html">
+                    <i class="fas fa-hand-holding-heart"></i> Services
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="quotes.html">
+                    <i class="fas fa-hand-holding-heart"></i> Get Quotes
+                </a>
+            </li>
+           <li class="nav-item">
+                <a class="nav-link" href="blog.html">
+                    <i class="fas fa-blog"></i> Blog
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="faq.html">
+                    <i class="fas fa-question-circle"></i> FAQs
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="support.html">
+                    <i class="fas fa-headset"></i> Support
+                </a>
+            </li>
+           
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="sidebar-contact">
+                <p><i class="fas fa-phone"></i> 1-800-123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@finalguard.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Hero Section -->
+    <section class="services-hero-section">
+        <div class="container">
+            <div class="row min-vh-60 align-items-center">
+                <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="services-hero-badge mb-4">
+                        <span class="badge-pill">Comprehensive Coverage</span>
+                    </div>
+                    <h1 class="services-hero-title">
+                        Our <span class="highlight">Services</span>
+                    </h1>
+                    <p class="services-hero-description mx-auto mb-5">
+                        We offer a range of final expense insurance solutions designed to provide 
+                        peace of mind and financial security for your loved ones when they need it most.
+                    </p>
+                    <br><br><br><br><br>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+ 
+
+    <!-- Additional Services Section -->
+    <section class="additional-services-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">More Ways We Help</span>
+                <h2 class="section-title">Additional Coverage Options</h2>
+                <p class="section-description">Enhance your policy with these valuable add-ons</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4>Critical Illness</h4>
+                        <p>Lump sum payment upon diagnosis of covered critical illness</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-car-crash"></i>
+                        </div>
+                        <h4>Accidental Death</h4>
+                        <p>Additional benefit for accidental death</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <h4>Hospital Indemnity</h4>
+                        <p>Daily benefit for hospital stays</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="addon-card">
+                        <div class="addon-icon">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <h4>Return of Premium</h4>
+                        <p>Get premiums back if you cancel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Simple Process</span>
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-description">Getting covered is easy with our streamlined process</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-file-signature"></i>
+                        </div>
+                        <h4>Request a Quote</h4>
+                        <p>Fill out our simple form or call us for a free, no-obligation quote</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h4>Choose Your Plan</h4>
+                        <p>Select the coverage amount and options that fit your needs</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-file-contract"></i>
+                        </div>
+                        <h4>Complete Application</h4>
+                        <p>Quick application with no medical exams required</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-icon">
+                            <i class="fas fa-shield-heart"></i>
+                        </div>
+                        <h4>Get Covered</h4>
+                        <p>Receive your policy and enjoy peace of mind</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="benefits-image">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Happy Family" class="img-fluid rounded-4 shadow-lg">
+                        <div class="benefits-badge">
+                            <i class="fas fa-check-circle"></i>
+                            <span>98% Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="benefits-content">
+                        <span class="section-subtitle">Why Choose Us</span>
+                        <h2 class="section-title">Benefits of Working With Us</h2>
+                        
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Fast Claims Processing</h4>
+                                    <p>Most claims are processed within 24-48 hours</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-hand-holding-heart"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Compassionate Support</h4>
+                                    <p>Dedicated agents available to help you 24/7</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Guaranteed Acceptance</h4>
+                                    <p>No medical exams or health questions</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <div class="benefit-text">
+                                    <h4>Affordable Premiums</h4>
+                                    <p>Plans starting as low as $9.95 per month</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="contact.html" class="btn btn-benefits mt-4">
+                            Get Started Today <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Common Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-description">Find answers to common questions about our services</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="servicesFaqAccordion">
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#servicesFaq1">
+                                    What is final expense insurance?
+                                </button>
+                            </h2>
+                            <div id="servicesFaq1" class="accordion-collapse collapse show" data-bs-parent="#servicesFaqAccordion">
+                                <div class="accordion-body">
+                                    Final expense insurance is a type of whole life insurance designed to cover end-of-life expenses such as funeral costs, medical bills, and outstanding debts. It provides peace of mind knowing your loved ones won't be burdened with these expenses.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#servicesFaq2">
+                                    How much coverage do I need?
+                                </button>
+                            </h2>
+                            <div id="servicesFaq2" class="accordion-collapse collapse" data-bs-parent="#servicesFaqAccordion">
+                                <div class="accordion-body">
+                                    The average funeral costs between $7,000 and $12,000. We recommend coverage between $5,000 and $25,000 depending on your specific needs, outstanding debts, and the type of service you desire.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#servicesFaq3">
+                                    Can I customize my coverage?
+                                </button>
+                            </h2>
+                            <div id="servicesFaq3" class="accordion-collapse collapse" data-bs-parent="#servicesFaqAccordion">
+                                <div class="accordion-body">
+                                    Yes! You can choose your coverage amount and add optional riders like accidental death benefit or critical illness coverage to customize your policy to meet your specific needs.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#servicesFaq4">
+                                    When does coverage begin?
+                                </button>
+                            </h2>
+                            <div id="servicesFaq4" class="accordion-collapse collapse" data-bs-parent="#servicesFaqAccordion">
+                                <div class="accordion-body">
+                                    Coverage typically begins immediately upon approval of your application and receipt of your first premium payment. Some policies may have a waiting period for certain conditions.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-wrapper text-center" data-aos="zoom-in">
+                <h2>Ready to Get Covered?</h2>
+                <p>Contact us today for a free, no-obligation quote.</p>
+                <a href="contact.html" class="btn btn-light btn-lg">Request Free Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="currentColor" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <div class="footer-particles">
+            <div class="particle" style="--i:1"></div>
+            <div class="particle" style="--i:2"></div>
+            <div class="particle" style="--i:3"></div>
+            <div class="particle" style="--i:4"></div>
+            <div class="particle" style="--i:5"></div>
+            <div class="particle" style="--i:6"></div>
+            <div class="particle" style="--i:7"></div>
+            <div class="particle" style="--i:8"></div>
+            <div class="particle" style="--i:9"></div>
+            <div class="particle" style="--i:10"></div>
+        </div>
+
+        <div class="container">
+            <!-- Animated Footer Logo/Brand -->
+            <div class="footer-brand" data-aos="fade-up" data-aos-duration="1000">
+                <div class="brand-icon-wrapper">
+                    <i class="fas fa-shield-heart"></i>
+                    <div class="ripple-animation"></div>
+                </div>
+                <h2>FinalGuard</h2>
+                <div class="brand-tagline">Protecting What Matters Most</div>
+            </div>
+
+            <!-- Main Footer Content -->
+            <div class="row g-4">
+                <!-- Company Info with Animated Stats -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-info-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📋</span>
+                            About Us
+                        </h4>
+                        <div class="info-content">
+                            <p class="company-description">
+                                Protecting families and securing futures since 1995. We're committed to providing peace of mind through reliable final expense insurance.
+                            </p>
+                            
+                            <!-- Animated Stats -->
+                            <div class="footer-stats">
+                                <div class="stat-item">
+                                    <div class="stat-icon">👥</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="50000">0</span>
+                                        <span class="stat-label">Clients</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">⭐</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="15">0</span>
+                                        <span class="stat-label">Years</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">🏆</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="25">0</span>
+                                        <span class="stat-label">Awards</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Animated Contact Info -->
+                            <div class="footer-contact-mini">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>1-800-123-4567</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>info@finalguard.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links with Animated Icons -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">🔗</span>
+                            Quick Links
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                              <li><a href="quotes.html"><i class="fas fa-chevron-right"></i> Get Quotes</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Resources with Hover Effects -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📚</span>
+                            Resources
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="blogs.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                            <li><a href="faqs.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+                            <li><a href="privacy.html"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="support.html"><i class="fas fa-chevron-right"></i> Support Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Footer Bottom -->
+            <div class="footer-bottom-enhanced" data-aos="fade-up">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="copyright">
+                            <i class="far fa-copyright"></i>
+                            <span>2024 FinalGuard. All rights reserved.</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-badges">
+                            <a href="privacy.html" class="badge text-decoration-none">
+                                <i class="fas fa-shield-alt"></i>
+                                SSL Secure
+                            </a>
+                            <a href="privacy.html" class="badge text-decoration-none">
+                                <i class="fas fa-lock"></i>
+                                Privacy Protected
+                            </a>
+                          
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-made-with">
+                    Designed with <i class="fas fa-heart heart-beat"></i> for your peace of mind
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

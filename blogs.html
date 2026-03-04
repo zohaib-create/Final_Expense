@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - FinalExpense Insurance</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-heart"></i>
+                <span>FinalExpense</span>
+            </a>
+            
+            <!-- Animated Hamburger Menu -->
+            <button class="navbar-toggler" type="button" id="menuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                 
+                
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="blogs.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faqs.html">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="support.html">Support</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-shield-heart"></i>
+            <span>FinalExpense</span>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-info-circle"></i> About
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="services.html">
+                    <i class="fas fa-hand-holding-heart"></i> Services
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="testimonials.html">
+                    <i class="fas fa-star"></i> Testimonials
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="blogs.html">
+                    <i class="fas fa-blog"></i> Blog
+                </a>
+            </li>
+          
+            <li class="nav-item">
+                <a class="nav-link" href="faqs.html">
+                    <i class="fas fa-question-circle"></i> FAQs
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="support.html">
+                    <i class="fas fa-headset"></i> Support
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="contact.html">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="sidebar-contact">
+                <p><i class="fas fa-phone"></i> 1-800-123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@finalguard.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero-section">
+        <div class="container">
+            <div class="row min-vh-50 align-items-center">
+                <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="blog-hero-badge mb-4">
+                        <span class="badge-pill">Knowledge Center</span>
+                    </div>
+                    <h1 class="blog-hero-title">
+                        Our <span class="highlight">Blog</span>
+                    </h1>
+                    <p class="blog-hero-description mx-auto mb-5">
+                        Insights, tips, and advice to help you make informed decisions about final expense planning.
+                    </p>
+                    <br><br>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="category-filters" data-aos="fade-up">
+                        <button class="category-btn active" data-category="all">All Posts</button>
+                        <button class="category-btn" data-category="planning">Planning Tips</button>
+                        <button class="category-btn" data-category="family">Family Stories</button>
+                        <button class="category-btn" data-category="guide">Insurance Guide</button>
+                        <button class="category-btn" data-category="financial">Financial Advice</button>
+                        <button class="category-btn" data-category="news">News & Updates</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Section - SINGLE PAGE (all articles visible) -->
+    <section class="blog-posts-section">
+        <div class="container">
+            
+            <!-- ARTICLE 1 - Full Post -->
+            <div class="blog-post-full" data-category="planning" data-aos="fade-up">
+                <div class="post-header">
+                    <div class="post-meta-top">
+                        <span class="post-category">Planning Tips</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> March 15, 2024</span>
+                        <span class="post-author"><i class="fas fa-user"></i> Sarah Johnson</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 8 min read</span>
+                    </div>
+                    <h2 class="post-title">5 Essential Steps for Final Expense Planning</h2>
+                </div>
+                
+                <div class="post-featured-image">
+                    <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Planning Tips" class="img-fluid rounded-4">
+                </div>
+                
+                <div class="post-content-full">
+                    <p class="post-intro">Planning for final expenses can feel overwhelming, but with the right approach, you can ensure your loved ones are protected. Here are five essential steps to get started on your final expense planning journey.</p>
+                    
+                    <h3>1. Calculate Your Potential Costs</h3>
+                    <p>The first step is understanding what final expenses typically cost. The average funeral in the United States ranges from $7,000 to $12,000. This includes funeral services, casket, burial plot, headstone, and other related expenses. Don't forget to factor in outstanding medical bills, credit card debt, and other end-of-life expenses that could burden your family.</p>
+                    
+                    <h3>2. Evaluate Your Current Financial Situation</h3>
+                    <p>Take stock of your savings, existing life insurance policies, and other assets that could be used for final expenses. Many people have small life insurance policies through work or other sources that they forget about. Also consider any prepaid funeral plans you may have already arranged.</p>
+                    
+                    <h3>3. Research Insurance Options</h3>
+                    <p>Final expense insurance, also known as burial insurance, is specifically designed to cover end-of-life costs. These policies typically range from $5,000 to $25,000 and have simplified underwriting with no medical exam required. Compare different providers, coverage amounts, and premium costs to find the best fit for your budget.</p>
+                    
+                    <h3>4. Consider Your Family's Needs</h3>
+                    <p>Think about who will be responsible for handling your final arrangements. Discuss your wishes with your loved ones so they understand your preferences. This conversation, while difficult, can prevent confusion and stress during an emotional time. Your policy can also provide financial breathing room for your family to grieve without immediate financial pressure.</p>
+                    
+                    <h3>5. Take Action Today</h3>
+                    <p>The best time to plan for final expenses is now. Premiums are typically lower when you're younger and healthier, and having a plan in place provides peace of mind. Start by requesting quotes from reputable providers, comparing coverage options, and choosing a policy that fits your needs and budget.</p>
+                    
+                    <div class="post-footer">
+                        <div class="post-tags">
+                            <span class="tag">#PlanningTips</span>
+                            <span class="tag">#FinalExpense</span>
+                            <span class="tag">#FinancialPlanning</span>
+                        </div>
+                        <div class="post-share">
+                            <span>Share:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ARTICLE 2 - Full Post -->
+            <div class="blog-post-full" data-category="family" data-aos="fade-up">
+                <div class="post-header">
+                    <div class="post-meta-top">
+                        <span class="post-category">Family Stories</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> March 10, 2024</span>
+                        <span class="post-author"><i class="fas fa-user"></i> Maria Garcia</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 6 min read</span>
+                    </div>
+                    <h2 class="post-title">How One Family Found Peace of Mind</h2>
+                </div>
+                
+                <div class="post-featured-image">
+                    <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Family Stories" class="img-fluid rounded-4">
+                </div>
+                
+                <div class="post-content-full">
+                    <p class="post-intro">When the Thompson family started their final expense journey, they never expected the peace of mind it would bring. Here's their story of how planning ahead made all the difference.</p>
+                    
+                    <p>Margaret Thompson, 72, had been putting off discussions about final expenses with her three adult children. "It felt morbid and uncomfortable," she admits. "I didn't want to burden them with these conversations."</p>
+                    
+                    <p>But when her close friend passed away unexpectedly, leaving her family to scramble for funds, Margaret decided it was time to act. She reached out to FinalGuard and requested a simple quote.</p>
+                    
+                    <p>"The agent was so compassionate and patient," Margaret recalls. "She explained everything in plain language and helped me choose a $12,000 policy that fit my monthly budget perfectly."</p>
+                    
+                    <p>Margaret then had a family meeting to discuss her wishes. "It was actually a beautiful experience," says her daughter, Jennifer. "Mom shared her preferences for her memorial service, and we all felt closer knowing what she wanted. The financial part was already handled, so we could just focus on honoring her life."</p>
+                    
+                    <p>Today, Margaret says she sleeps better at night. "I've done my part. My children won't have to worry about how to pay for anything. That's true peace of mind."</p>
+                    
+                    <div class="post-footer">
+                        <div class="post-tags">
+                            <span class="tag">#FamilyStories</span>
+                            <span class="tag">#RealLife</span>
+                            <span class="tag">#PeaceOfMind</span>
+                        </div>
+                        <div class="post-share">
+                            <span>Share:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ARTICLE 3 - Full Post -->
+            <div class="blog-post-full" data-category="guide" data-aos="fade-up">
+                <div class="post-header">
+                    <div class="post-meta-top">
+                        <span class="post-category">Insurance Guide</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> March 5, 2024</span>
+                        <span class="post-author"><i class="fas fa-user"></i> Robert Chen</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 10 min read</span>
+                    </div>
+                    <h2 class="post-title">Understanding Final Expense vs. Life Insurance</h2>
+                </div>
+                
+                <div class="post-featured-image">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Insurance Guide" class="img-fluid rounded-4">
+                </div>
+                
+                <div class="post-content-full">
+                    <p class="post-intro">Many people confuse final expense insurance with traditional life insurance. Here's what you need to know about the differences and which might be right for you.</p>
+                    
+                    <h3>What is Final Expense Insurance?</h3>
+                    <p>Final expense insurance, also called burial insurance, is a type of whole life insurance with smaller face amounts, typically $5,000 to $25,000. It's designed specifically to cover end-of-life costs like funerals, medical bills, and outstanding debts. These policies feature simplified underwriting with no medical exam—just a few health questions.</p>
+                    
+                    <h3>What is Traditional Life Insurance?</h3>
+                    <p>Traditional life insurance comes in two main forms: term life (coverage for a specific period) and whole life (permanent coverage). These policies typically offer much higher coverage amounts, from $100,000 to millions of dollars. They require more extensive underwriting, often including a medical exam, and are designed to replace income, pay off mortgages, and provide long-term financial security for dependents.</p>
+                    
+                    <h3>Key Differences</h3>
+                    <ul>
+                        <li><strong>Coverage Amount:</strong> Final expense: $5,000-$25,000 | Traditional: $100,000+</li>
+                        <li><strong>Underwriting:</strong> Final expense: Simplified, no exam | Traditional: Full underwriting, usually requires exam</li>
+                        <li><strong>Premium Cost:</strong> Final expense: Lower, more affordable | Traditional: Higher, based on health and coverage</li>
+                        <li><strong>Purpose:</strong> Final expense: End-of-life costs | Traditional: Income replacement, wealth transfer</li>
+                        <li><strong>Approval Time:</strong> Final expense: Often same day | Traditional: Weeks to months</li>
+                    </ul>
+                    
+                    <h3>Which One Do You Need?</h3>
+                    <p>If you're over 50, have health issues, or simply want to ensure your final expenses are covered without burdening your family, final expense insurance is likely the right choice. If you're younger, have dependents who rely on your income, or have significant debts like a mortgage, traditional life insurance may be more appropriate.</p>
+                    
+                    <p>Many people benefit from having both—a traditional policy for income replacement and a final expense policy specifically for end-of-life costs.</p>
+                    
+                    <div class="post-footer">
+                        <div class="post-tags">
+                            <span class="tag">#InsuranceGuide</span>
+                            <span class="tag">#LifeInsurance</span>
+                            <span class="tag">#FinalExpense</span>
+                        </div>
+                        <div class="post-share">
+                            <span>Share:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ARTICLE 4 - Full Post -->
+            <div class="blog-post-full" data-category="financial" data-aos="fade-up">
+                <div class="post-header">
+                    <div class="post-meta-top">
+                        <span class="post-category">Financial Advice</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> February 28, 2024</span>
+                        <span class="post-author"><i class="fas fa-user"></i> Jennifer White</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 7 min read</span>
+                    </div>
+                    <h2 class="post-title">5 Ways to Save on Final Expense Insurance</h2>
+                </div>
+                
+                <div class="post-featured-image">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Financial Advice" class="img-fluid rounded-4">
+                </div>
+                
+                <div class="post-content-full">
+                    <p class="post-intro">Final expense insurance doesn't have to break the bank. Here are five practical tips to get affordable coverage that fits your budget.</p>
+                    
+                    <h3>1. Apply When You're Younger and Healthier</h3>
+                    <p>While final expense insurance doesn't require a medical exam, premiums are still based on your age and health. Applying in your 50s or early 60s can lock in significantly lower rates than waiting until your 70s or 80s.</p>
+                    
+                    <h3>2. Choose the Right Coverage Amount</h3>
+                    <p>Don't over-insure. Calculate your actual final expenses—funeral costs, outstanding debts, and a small buffer—and choose a policy that matches that amount. The average funeral costs $7,000-$12,000, so a $10,000 policy is often sufficient.</p>
+                    
+                    <h3>3. Compare Multiple Providers</h3>
+                    <p>Rates can vary significantly between insurance companies for the same coverage. Get quotes from at least three different providers and compare not just the premium, but also the financial strength ratings and customer reviews.</p>
+                    
+                    <h3>4. Consider Payment Frequency</h3>
+                    <p>Paying annually rather than monthly can save you up to 8-10% in administrative fees. If you can afford the lump sum, annual payments are almost always cheaper in the long run.</p>
+                    
+                    <h3>5. Look for Level Benefit Policies</h3>
+                    <p>Some policies have graded benefits, meaning the full death benefit isn't available for the first 2-3 years. Level benefit policies provide full coverage from day one and are worth the slightly higher premium for the peace of mind they offer.</p>
+                    
+                    <div class="post-footer">
+                        <div class="post-tags">
+                            <span class="tag">#FinancialAdvice</span>
+                            <span class="tag">#MoneySaving</span>
+                            <span class="tag">#BudgetTips</span>
+                        </div>
+                        <div class="post-share">
+                            <span>Share:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- ARTICLE 5 - Full Post -->
+            <div class="blog-post-full" data-category="news" data-aos="fade-up">
+                <div class="post-header">
+                    <div class="post-meta-top">
+                        <span class="post-category">News & Updates</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> February 20, 2024</span>
+                        <span class="post-author"><i class="fas fa-user"></i> Michael Chen</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 5 min read</span>
+                    </div>
+                    <h2 class="post-title">New Changes in Final Expense Industry for 2024</h2>
+                </div>
+                
+                <div class="post-featured-image">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="News" class="img-fluid rounded-4">
+                </div>
+                
+                <div class="post-content-full">
+                    <p class="post-intro">The final expense industry is evolving. Learn about the latest changes and how they might affect your coverage.</p>
+                    
+                    <h3>Digital Transformation</h3>
+                    <p>More insurers are offering fully digital applications that can be completed in minutes on a smartphone or tablet. This includes e-signatures and instant decisions, making the process faster and more convenient than ever.</p>
+                    
+                    <h3>Expanded Coverage Options</h3>
+                    <p>Several major carriers have introduced new riders and options for final expense policies, including accidental death benefits, critical illness riders, and return-of-premium features. These additions provide more flexibility to customize coverage.</p>
+                    
+                    <h3>Premium Adjustments</h3>
+                    <p>Due to economic factors, some insurers have adjusted their premium rates. However, competition remains strong, and shopping around can still yield affordable options. We recommend reviewing your policy annually to ensure you're still getting the best value.</p>
+                    
+                    <h3>Regulatory Updates</h3>
+                    <p>New regulations in several states have improved consumer protections, including clearer disclosure of policy terms and cooling-off periods for reconsideration. These changes make it easier for consumers to make informed decisions.</p>
+                    
+                    <div class="post-footer">
+                        <div class="post-tags">
+                            <span class="tag">#IndustryNews</span>
+                            <span class="tag">#2024Updates</span>
+                            <span class="tag">#InsuranceTrends</span>
+                        </div>
+                        <div class="post-share">
+                            <span>Share:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="blog-newsletter-section">
+        <div class="container">
+            <div class="newsletter-wrapper" data-aos="zoom-in">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="newsletter-content">
+                            <span class="subtitle">Stay Updated</span>
+                            <h2>Subscribe to Our Newsletter</h2>
+                            <p>Get the latest articles, tips, and resources delivered straight to your inbox.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <form class="newsletter-form-large">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Your Email Address" required>
+                                <button type="submit">Subscribe</button>
+                            </div>
+                            <p class="form-text">We respect your privacy. Unsubscribe at any time.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="currentColor" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <div class="footer-particles">
+            <div class="particle" style="--i:1"></div>
+            <div class="particle" style="--i:2"></div>
+            <div class="particle" style="--i:3"></div>
+            <div class="particle" style="--i:4"></div>
+            <div class="particle" style="--i:5"></div>
+            <div class="particle" style="--i:6"></div>
+            <div class="particle" style="--i:7"></div>
+            <div class="particle" style="--i:8"></div>
+            <div class="particle" style="--i:9"></div>
+            <div class="particle" style="--i:10"></div>
+        </div>
+
+        <div class="container">
+            <!-- Animated Footer Logo/Brand -->
+            <div class="footer-brand" data-aos="fade-up" data-aos-duration="1000">
+                <div class="brand-icon-wrapper">
+                    <i class="fas fa-shield-heart"></i>
+                    <div class="ripple-animation"></div>
+                </div>
+                <h2>FinalGuard</h2>
+                <div class="brand-tagline">Protecting What Matters Most</div>
+            </div>
+
+            <!-- Main Footer Content -->
+            <div class="row g-4">
+                <!-- Company Info with Animated Stats -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-info-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📋</span>
+                            About Us
+                        </h4>
+                        <div class="info-content">
+                            <p class="company-description">
+                                Protecting families and securing futures since 1995. We're committed to providing peace of mind through reliable final expense insurance.
+                            </p>
+                            
+                            <!-- Animated Stats -->
+                            <div class="footer-stats">
+                                <div class="stat-item">
+                                    <div class="stat-icon">👥</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="50000">0</span>
+                                        <span class="stat-label">Clients</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">⭐</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="15">0</span>
+                                        <span class="stat-label">Years</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">🏆</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="25">0</span>
+                                        <span class="stat-label">Awards</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Animated Contact Info -->
+                            <div class="footer-contact-mini">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>1-800-123-4567</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>info@finalguard.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links with Animated Icons -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">🔗</span>
+                            Quick Links
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Resources with Hover Effects -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📚</span>
+                            Resources
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="blogs.html">Blog</a></li>
+                            <li><a href="faqs.html">FAQs</a></li>
+                            <li><a href="privacy.html">Privacy Policy</a></li>
+                            
+                            <li><a href="support.html">Support Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Footer Bottom -->
+            <div class="footer-bottom-enhanced" data-aos="fade-up">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="copyright">
+                            <i class="far fa-copyright"></i>
+                            <span>2024 FinalGuard. All rights reserved.</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-badges">
+                            <span class="badge">
+                                <i class="fas fa-shield-alt"></i>
+                                SSL Secure
+                            </span>
+                            <span class="badge">
+                                <i class="fas fa-lock"></i>
+                                Privacy Protected
+                            </span>
+                            <span class="badge">
+                                <i class="fas fa-credit-card"></i>
+                                Secure Payment
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-made-with">
+                    Designed with <i class="fas fa-heart heart-beat"></i> for your peace of mind
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Blog Filter Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Category filtering
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const blogPosts = document.querySelectorAll('.blog-post-full');
+            
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    
+                    // Filter posts
+                    blogPosts.forEach(post => {
+                        if (category === 'all' || post.getAttribute('data-category') === category) {
+                            post.style.display = 'block';
+                            // Add animation
+                            post.style.animation = 'fadeIn 0.5s ease';
+                        } else {
+                            post.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

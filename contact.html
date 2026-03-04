@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - FinalExpense Insurance</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-shield-heart"></i>
+                <span>FinalExpense</span>
+            </a>
+            
+            <!-- Animated Hamburger Menu -->
+            <button class="navbar-toggler" type="button" id="menuBtn">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quotes.html">Get Quotes</a>
+                    </li>
+                  
+               
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                       <li class="nav-item">
+                        <a class="nav-link" href="blogs.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faqs.html">FAQs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="support.html">Support</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="overlay"></div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-shield-heart"></i>
+            <span>FinalExpense</span>
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="sidebar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="about.html">
+                    <i class="fas fa-info-circle"></i> About
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="services.html">
+                    <i class="fas fa-hand-holding-heart"></i> Services
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="quotes.html">
+                    <i class="fas fa-hand-holding-heart"></i> Get Quotes
+                </a>
+            </li>
+           
+                  <li class="nav-item">
+                <a class="nav-link" href="blogs.html">
+                    <i class="fas fa-blog"></i> Blog
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="faqs.html">
+                    <i class="fas fa-question-circle"></i> FAQs
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="support.html">
+                    <i class="fas fa-headset"></i> Support
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" href="contact.html">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="sidebar-contact">
+                <p><i class="fas fa-phone"></i> 1-800-123-4567</p>
+                <p><i class="fas fa-envelope"></i> info@finalguard.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero-section">
+        <div class="container">
+            <div class="row min-vh-60 align-items-center">
+                <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="contact-hero-badge mb-4">
+                        <span class="badge-pill">Get In Touch</span>
+                    </div>
+                    <h1 class="contact-hero-title">
+                        Contact <span class="highlight">Us</span>
+                    </h1>
+                    <p class="contact-hero-description mx-auto mb-5">
+                        We're here to answer your questions and help you protect what matters most. 
+                        Reach out to us anytime – our team is ready to assist you.
+                    </p>
+                    <br><br><br><br>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Visit Us</h3>
+                        <p>123 Insurance Avenue, Suite 100<br>New York, NY 10001<br>United States</p>
+                        <a href="#" class="contact-card-link">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h3>Call Us</h3>
+                        <p class="mb-1"><strong>Toll-Free:</strong> 1-800-123-4567</p>
+                        <p class="mb-1"><strong>Local:</strong> (212) 555-0123</p>
+                        <p><strong>Fax:</strong> (212) 555-0124</p>
+                        <div class="contact-hours">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 9am - 6pm EST</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        <p class="mb-2"><strong>General Inquiries:</strong><br>info@finalguard.com</p>
+                        <p class="mb-2"><strong>Support:</strong><br>support@finalguard.com</p>
+                        <p><strong>Claims:</strong><br>claims@finalguard.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Form -->
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="form-container">
+                        <div class="form-header mb-4">
+                            <span class="section-subtitle">Send a Message</span>
+                            <h2 class="section-title">We'd Love to Hear From You</h2>
+                            <p class="form-description">Fill out the form below and we'll get back to you within 24 hours.</p>
+                        </div>
+                        
+                        <form class="contact-form-enhanced" id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="firstName" placeholder="First Name" required>
+                                        <label for="firstName">First Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="lastName" placeholder="Last Name" required>
+                                        <label for="lastName">Last Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" placeholder="Email Address" required>
+                                        <label for="email">Email Address</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="tel" class="form-control" id="phone" placeholder="Phone Number">
+                                        <label for="phone">Phone Number</label>
+                                    </div>
+                                </div>
+                               
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" id="message" placeholder="Your Message" style="height: 150px" required></textarea>
+                                        <label for="message">Your Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="privacyPolicy" required>
+                                        <label class="form-check-label" for="privacyPolicy">
+                                            I agree to the <a href="#">Privacy Policy</a> and consent to being contacted.
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-send">
+                                        <span>Send Message</span>
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-status" id="formStatus"></div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Map & Additional Info -->
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="map-container">
+                        <div class="map-header mb-4">
+                            <span class="section-subtitle">Our Location</span>
+                            <h2 class="section-title">Find Us Here</h2>
+                        </div>
+                        
+                        <!-- Map Embed -->
+                        <div class="map-wrapper">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.1583095412!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1645564567890!5m2!1sen!2s" 
+                                width="100%" 
+                                height="350" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        
+                        <!-- Business Hours -->
+                        <div class="business-hours mt-4">
+                            <h4><i class="fas fa-clock"></i> Business Hours</h4>
+                            <div class="hours-grid">
+                                <div class="hour-item">
+                                    <span class="day">Monday - Friday</span>
+                                    <span class="time">9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="hour-item">
+                                    <span class="day">Saturday</span>
+                                    <span class="time">10:00 AM - 4:00 PM</span>
+                                </div>
+                               
+                                <div class="hour-item emergency">
+                                    <span class="day">24/7 Claims</span>
+                                    <span class="time">1-800-123-4567</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Quick Answers</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-description">Find quick answers to common questions about our services</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How quickly are claims processed?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We process most claims within 24-48 hours of receiving all required documentation. Our dedicated claims team works efficiently to ensure your loved ones receive the funds they need as quickly as possible.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Is there a medical exam required?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    No, our final expense plans feature guaranteed acceptance with no medical exams or health questions. Everyone qualifies regardless of age or health condition.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Can I get a quote online?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! You can request a free quote through our contact form, or call us directly at 1-800-123-4567. Our representatives will provide you with a personalized quote based on your needs.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    What payment methods do you accept?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We accept all major credit cards (Visa, MasterCard, American Express), bank drafts, and electronic funds transfer. Premiums can be paid monthly, quarterly, or annually.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-wrapper text-center" data-aos="zoom-in">
+                <h2>Ready to Get Started?</h2>
+                <p>Get your free quote today and secure your family's future.</p>
+                <a href="#contact" class="btn btn-light btn-lg">Request Free Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="currentColor" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+
+        <div class="footer-particles">
+            <div class="particle" style="--i:1"></div>
+            <div class="particle" style="--i:2"></div>
+            <div class="particle" style="--i:3"></div>
+            <div class="particle" style="--i:4"></div>
+            <div class="particle" style="--i:5"></div>
+            <div class="particle" style="--i:6"></div>
+            <div class="particle" style="--i:7"></div>
+            <div class="particle" style="--i:8"></div>
+            <div class="particle" style="--i:9"></div>
+            <div class="particle" style="--i:10"></div>
+        </div>
+
+        <div class="container">
+            <div class="footer-brand" data-aos="fade-up" data-aos-duration="1000">
+                <div class="brand-icon-wrapper">
+                    <i class="fas fa-shield-heart"></i>
+                    <div class="ripple-animation"></div>
+                </div>
+                <h2>FinalGuard</h2>
+                <div class="brand-tagline">Protecting What Matters Most</div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-info-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📋</span>
+                            About Us
+                        </h4>
+                        <div class="info-content">
+                            <p class="company-description">
+                                Protecting families and securing futures since 1995. We're committed to providing peace of mind through reliable final expense insurance.
+                            </p>
+                            
+                            <!-- Animated Stats -->
+                            <div class="footer-stats">
+                                <div class="stat-item">
+                                    <div class="stat-icon">👥</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="50000">0</span>
+                                        <span class="stat-label">Clients</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">⭐</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="15">0</span>
+                                        <span class="stat-label">Years</span>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">🏆</div>
+                                    <div class="stat-details">
+                                        <span class="stat-value" data-target="25">0</span>
+                                        <span class="stat-label">Awards</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Animated Contact Info -->
+                            <div class="footer-contact-mini">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone-alt"></i>
+                                    <span>1-800-123-4567</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>info@finalguard.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links with Animated Icons -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">🔗</span>
+                            Quick Links
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                           <li><a href="quotes.html"><i class="fas fa-chevron-right"></i> Get Quotes</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Resources with Hover Effects -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="footer-links-card">
+                        <h4 class="footer-title">
+                            <span class="title-icon">📚</span>
+                            Resources
+                        </h4>
+                        <ul class="footer-links">
+                            <li><a href="blogs.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                            <li><a href="faqs.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+                            <li><a href="privacy.html"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="support.html"><i class="fas fa-chevron-right"></i> Support Center</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Footer Bottom -->
+            <div class="footer-bottom-enhanced" data-aos="fade-up">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="copyright">
+                            <i class="far fa-copyright"></i>
+                            <span>2024 FinalGuard. All rights reserved.</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-badges">
+                            <a href="privacy.html" class="badge text-decoration-none">
+                                <i class="fas fa-shield-alt"></i>
+                                SSL Secure
+                            </a>
+                            <a href="privacy.html" class="badge text-decoration-none">
+                                <i class="fas fa-lock"></i>
+                                Privacy Protected
+                            </a>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-made-with">
+                
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Contact Page Specific Script -->
+    <script>
+        // Contact form submission
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            const formStatus = document.getElementById('formStatus');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Show loading/sending status
+                    formStatus.innerHTML = '<div class="alert alert-info">Sending your message...</div>';
+                    
+                    // Simulate form submission (replace with actual AJAX)
+                    setTimeout(() => {
+                        formStatus.innerHTML = '<div class="alert alert-success">Thank you! Your message has been sent successfully. We\'ll get back to you within 24 hours.</div>';
+                        contactForm.reset();
+                        
+                        // Clear success message after 5 seconds
+                        setTimeout(() => {
+                            formStatus.innerHTML = '';
+                        }, 5000);
+                    }, 1500);
+                });
+            }
+            
+            // Floating labels enhancement
+            const floatingInputs = document.querySelectorAll('.form-floating input, .form-floating textarea, .form-floating select');
+            floatingInputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentElement.classList.add('focused');
+                });
+                
+                input.addEventListener('blur', function() {
+                    this.parentElement.classList.remove('focused');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
